@@ -1,5 +1,7 @@
 
-OpenBCI Cyton is an amazing piece of hardware. Connor Russamano and his team have created an amazing device that, when used correctly, can produce results similar to expensive equipment used by universities and labs costing significantly more than $100,000. If you have doubts, read [this](https://hal.inria.fr/hal-01278245/document) paper by Frey that evaluated the OpenBCI amplifier in a laboratory setting.   The OpenBCI system does, however, have a few limitations that must be considered, but nothing that cannot be overcome.  
+OpenBCI Cyton is an amazing piece of hardware. Connor Russamano and his team have created an amazing device that, when used correctly, can produce results similar to expensive equipment used by universities and labs costing significantly more than $100,000. If you have doubts, read [this](https://hal.inria.fr/hal-01278245/document) paper by Frey that evaluated the OpenBCI amplifier in a laboratory setting.
+
+The OpenBCI system does, however, have a few limitations that must be considered, but nothing that cannot be overcome.  
 
 Here are some things to consider:
 1. For multi-class motor imagery projects 8 channels are not enough for good results, you will need the Cyton Daisy board to give you 16 channels
@@ -27,7 +29,7 @@ We used the OpenBCI_GUI to control and monitor the experiment.  We used the SD C
 ### Analysis and development of the classifier
 We used the Anaconda distribution of Python and the Jupyter notebook for analysis platform. 
 
-Deciding to use [MNE](https://martinos.org/mne/stable/index.html) for the EEG data processing was probably the best choice we made.  Not only is MNE amazing software, but we found people in the MNE community to be super-helpful and friendly.  Just look at the footer on the official [MNE website](https://martinos.org/mne/stable/index.html) for the list of impressive organizations contributing to the code (MIT, Harvard and MGH are just the start!)  Also, MNE links seamlessly into the other powerful Python analysis packages - like Scikit-learn.
+Deciding to use [MNE](https://martinos.org/mne/stable/index.html) for the EEG data processing was probably the best choice we made (apart of course from our decision to use OpenBCI!)  Not only is MNE amazing software, but we found people in the MNE community to be super-helpful and friendly.  Just look at the footer on the official [MNE website](https://martinos.org/mne/stable/index.html) for the list of impressive organizations contributing to the code (MIT, Harvard and MGH are just the start!)  Also, MNE links seamlessly into the other powerful Python analysis packages - like Scikit-learn.
 
 ### Real-time Classification
 Initially we were really stuck trying to find a way to stream the real-time EEG signals to a Python program that would do the classification and drive the Tetris game we wanted to play.   However, AJ Keller (@pushtheworld) came to our rescue and introduced us to OpenBCI_Electron_Hub that he was in the process of developing. OpenBCI_Electron_Hub is a NodeJS application that connects to the Cyton board with the Wifi shield and publishes the data on a ZeroMQ message bus.  The data can be easily read from the bus by a Python app that subscribes to the same bus.  
