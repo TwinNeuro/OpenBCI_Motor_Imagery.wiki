@@ -4,10 +4,16 @@ Before we dive in, let's reflect on what we are trying to do.
 Our goal is to develop a EEG classifier that will take in a stream of real-time EEG signals from the OpenBCI Cyton headset and classify the signals according to the motor imagery "thought".  The output of this EEG classifier can be connected up to a device or an application to do something useful.
 
 This is represented in the figure below:
-![](https://github.com/TwinNeuro/OpenBCI_Motor_Imagery/blob/master/docs/images/TheEndGoal.png)
+![Picture of EEG data being classified into one of four thought classes](https://github.com/TwinNeuro/OpenBCI_Motor_Imagery/blob/master/docs/images/TheEndGoal.png)
 
+The work to get to this point is best described as three steps:
+
+![Three steps in a Motor Imagery project](https://github.com/TwinNeuro/OpenBCI_Motor_Imagery/blob/master/docs/images/StepsinBCIMIClassification.png)
+
+## Data collection
 To create this EEG classifier we need train it on data from the subject.  This is achieved though a process of "stimulus presentation" and data collection.  What this means is that the subject is presented with a series of randomized motor imagery tasks (like "imagine lifting a heavy weight with your left hand").  These tasks are called "thought classes" or "target classes".  In our project we used four classes ('left-arm', 'right-arm', 'left-ankle', 'right-ankle').  While the subject executes the motor imagery task, the associated EEG signals are recorded along with the class.  The data gathering process is typically broken up into trails, with each trial recording between 10 and 50 tasks.  
 
+## Analysis and developing the classifier
 Once we have enough data we can start the process of developing the EEG classifier.  For us this was an iterative process, as we struggled with the realities of real-world experimentation. We hope that this guide will help you avoid much of this frustration.  
 
 The process of developing the classifier is typically divided into three steps:
@@ -15,6 +21,7 @@ The process of developing the classifier is typically divided into three steps:
 2. Feature extraction - analyzing the streams of EEG voltages and extracting "useful" information
 3. Model generation - using a process of cross-validation to train the EEG classifier using one of the classification algorithms.
 
+## Real-time classification
 The hard part is now done.  All that remains is to package the EEG classifier in a program that will read a stream of real-time EEG signals and merrily produce a string of classifications in real-time.
 
 # How this works with OpenBCI Cyton
@@ -27,7 +34,7 @@ Here are some things to consider:
 1. To support the analysis and generation of the classifier, it is necessary to insert "markers" into the EEG data to signal the timing and the class of the task that the subject is executing.  To accomplish this we extended the functionality of the OpenBCI_32_bit firmware to support "markers" sent to the board using UDP over Wifi.  (These changes were included into official firmware from V3.1.0 and the latest OpenBCI GUI). This means that you need to use a Wifi shield with the OpenBCI Cyton.
 
 Our setup for the data collection phase is illustrated in the figure below:
-
+![](https://github.com/TwinNeuro/OpenBCI_Motor_Imagery/blob/master/docs/images/DataCollectionSetup.png)
 
 
 
