@@ -1,6 +1,5 @@
 Before we dive in, let's reflect on what we are trying to do.  
 
-# High level view of the challenge
 Our goal is to develop a EEG classifier that will take in a stream of real-time EEG signals from the OpenBCI Cyton headset and classify the signals according to the motor imagery "thought".  The output of this EEG classifier can be connected up to a device or an application to do something useful.
 
 This is represented in the figure below where the EEG data stream from a subject is analyzed by a classifier which predicts that the thought is "right-arm":
