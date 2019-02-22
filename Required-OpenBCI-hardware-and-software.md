@@ -27,7 +27,7 @@ We used the open source SNAP stimulus presentation software written by Christiaa
 We used the OpenBCI_GUI to control and monitor the experiment.  We used the SD Card to save the EEG signals as we found it very reliable (when a correctly formatted SD card is used!)
 
 ### Analysis and development of the classifier
-We used the Anaconda distribution of Python and the Jupyter notebook for analysis platform. 
+We used the [Anaconda](https://www.anaconda.com/distribution/) distribution of Python and the Jupyter notebook for analysis platform. 
 
 Deciding to use [MNE](https://martinos.org/mne/stable/index.html) for the EEG data processing was probably the best choice we made (apart of course from our decision to use OpenBCI!)  Not only is MNE amazing software, but we found people in the MNE community to be super-helpful and friendly.  Just look at the footer on the official [MNE website](https://martinos.org/mne/stable/index.html) for the list of impressive organizations contributing to the code (MIT, Harvard and MGH are just the start!)  Also, MNE links seamlessly into the other powerful Python analysis packages - like Scikit-learn.
 
@@ -35,7 +35,6 @@ Deciding to use [MNE](https://martinos.org/mne/stable/index.html) for the EEG da
 Initially we were really stuck trying to find a way to stream the real-time EEG signals to a Python program that would do the classification and drive the Tetris game we wanted to play.   However, AJ Keller (@pushtheworld) came to our rescue and introduced us to OpenBCI_Electron_Hub that he was in the process of developing. OpenBCI_Electron_Hub is a NodeJS application that connects to the Cyton board with the Wifi shield and publishes the data on a ZeroMQ message bus.  The data can be easily read from the bus by a Python app that subscribes to the same bus.  
 
 Once we had the real-time data in Python, we could use the classifier developed earlier.
-
 
 
 
