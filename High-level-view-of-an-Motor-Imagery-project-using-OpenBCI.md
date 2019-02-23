@@ -7,6 +7,9 @@ This is represented in the figure below where the EEG data stream from a subject
 
 The work to get to this point is best described as three steps.  The following figure shows the steps and the topics covered by this wiki:
 ![Three steps in a Motor Imagery project](https://github.com/TwinNeuro/OpenBCI_Motor_Imagery/blob/master/docs/images/StepsinBCIMIClassification.png)
+
+This wiki will attempt to provide guidance on all the bullet points under each step.
+
 ## Data collection
 To create this EEG classifier we need train it on data from the subject.  This is achieved though a process of "stimulus presentation" and data collection.  What this means is that the subject is presented with a series of randomized motor imagery tasks (like "imagine lifting a heavy weight with your left hand").  These tasks are called "thought classes" or "target classes".  In our project we used four classes ('left-arm', 'right-arm', 'left-ankle', 'right-ankle').  While the subject executes the motor imagery task, the associated EEG signals are recorded along with the class.  The data gathering process is typically broken up into trails, with each trial recording between 10 and 50 tasks.  
 ## Analysis and developing the classifier
