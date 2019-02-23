@@ -6,4 +6,4 @@ Welcome to the OpenBCI_Motor_Imagery wiki!
 - Want to make this easier for other scientists and aspiring scientists
 - More information about [our science fair project](https://github.com/TwinNeuro/OpenBCI_Motor_Imagery/wiki/Our-Science-Fair-project)
 
-For [preprocessing](https://github.com/TwinNeuro/OpenBCI_Motor_Imagery/blob/master/docs/Preprocessing-Filtering/Preprocessing-Filtering.md)
+The best place to get started is by on the [High-level view of an Motor Imagery project using OpenBCI](https://github.com/TwinNeuro/OpenBCI_Motor_Imagery/wiki/High-level-view-of-an-Motor-Imagery-project-using-OpenBCI) page.  
