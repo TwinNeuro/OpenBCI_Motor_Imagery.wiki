@@ -21,7 +21,7 @@ A modified version of the SNAP Stimulus Presentation Software supporting markers
 
 SNAP requires Python 2.7 to run.  Create a Python 2.7 environment by running the following in the command line of a terminal (Mac OSX):
 
-`conda create -name py27 python=2.7`
+`conda create --name py27 python=2.7`
 
 This will create a Python 2.7 environment called "py27" that you can use by activating it through the command line command
 
