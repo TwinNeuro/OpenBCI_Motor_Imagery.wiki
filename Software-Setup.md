@@ -8,9 +8,9 @@ It is important to install the latest version of the OpenBCI firmware onto Cyton
 Download and install the latest OpenBCI_GUI from the [OpenBCI Software](http://docs.openbci.com/OpenBCI%20Software/00-OpenBCISoftware) page.
 
 # Python (Anaconda)
-The best way to install Python and all the libraries is by using Anaconda. Download it from the [Anaconda.org](https://www.anaconda.com/distribution/) main site.   
+The best way to install Python and all the libraries is by using Anaconda. Download it from the [Anaconda.com](https://www.anaconda.com/distribution/) main site.   
 
-Our suggestion is to download the Python 3.X version of Anaconda.
+Our suggestion is to download the Python 3.X version of Anaconda as your base Python environment.
 
 # MNE
 
@@ -18,6 +18,13 @@ Follow the instructions on the [Martinos site](https://www.martinos.org/mne/stab
 
 # SNAP Stimulus Presentation Software
 A modified version of the SNAP Stimulus Presentation Software supporting markers can be downloaded from the [TwinNeuro]{**insert links to the modified version**}
+
+SNAP requires Python 2.7 to run.  Create a Python 2.7 environment by running the following in the command line of a terminal (Mac OSX):
+`conda create -name py27 python=2.7`
+
+This will create a Python 2.7 environment called "py27" that you can use by activating it through the command line command
+
+`conda activate py27`
 
 # Download this repository
 
