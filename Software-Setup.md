@@ -8,18 +8,16 @@ It is important to install the latest version of the OpenBCI firmware onto Cyton
 Download and install the latest OpenBCI_GUI from the [OpenBCI Software](http://docs.openbci.com/OpenBCI%20Software/00-OpenBCISoftware) page.
 
 # Python (Anaconda)
-The best way to install Python and all the libraries is by using Anaconda. Download it from the [Anaconda.org](https://www.anaconda.com/distribution/) main site. When we did this project MNE required Python 2.7 and all the notebooks were created on a Python 2.7 kernel. It would probably be very simple to update the notebooks to run on Python 3, but depending on you Python proficiency it is probably best to run the analysis in Python 2.7 first.  
+The best way to install Python and all the libraries is by using Anaconda. Download it from the [Anaconda.org](https://www.anaconda.com/distribution/) main site.   
 
-Our suggestion is to download the Python 3.6 version of Anaconda and then to create a Python 2.7 environment using the OSX bash shell command `conda create -name py27 python=2.7`. See the conda [documentation](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) for information on how to do this on other platforms.  
-
-Be sure to select the `py27` environment in Anaconda ("`Applications On..`" dropbox) before launching Jupyter so that the right kernel is running.
+Our suggestion is to download the Python 3.X version of Anaconda.
 
 # MNE
 
-Follow the instructions on the [Martinos site](https://www.martinos.org/mne/stable/install_mne_python.html) to install the MNE library in the Python environment you chose above.
+Follow the instructions on the [Martinos site](https://www.martinos.org/mne/stable/install_mne_python.html) to install the MNE library.  If you follow the process on this site, you will create a custom Python environment called "mne" with all the correct dependencies installed.
 
 # SNAP Stimulus Presentation Software
-A modified version of the SNAP Stimulus Presentation Software supporting markers can be downloaded from [here]{**insert links to the modified version**}
+A modified version of the SNAP Stimulus Presentation Software supporting markers can be downloaded from the [TwinNeuro]{**insert links to the modified version**}
 
 # Download this repository
 
