@@ -28,7 +28,7 @@ Then install the library
 `pip install pyriemann`
 
 # SNAP Stimulus Presentation Software
-A modified version of the SNAP Stimulus Presentation Software supporting markers can be downloaded from the [TwinNeuro]{**insert links to the modified version**}
+SNAP is a simple Stimulus Presentation system written by Christian Kothe when he worked at the Schwartz Center for Computation Neuroscience at UCSD. Despite being quite powerful, the SNAP code is quite simple to understand and modify.  A modified version of the SNAP Stimulus Presentation Software supporting markers can be downloaded from the [TwinNeuro]{**insert links to the modified version**}
 
 SNAP requires Python 2.7 to run.  Create a Python 2.7 environment by running the following in the command line of a terminal (Mac OSX):
 
