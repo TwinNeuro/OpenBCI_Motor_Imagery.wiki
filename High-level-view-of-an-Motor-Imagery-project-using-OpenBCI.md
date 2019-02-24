@@ -28,6 +28,6 @@ See the section [Data analysis and development of the classification model](http
 ## Real-time classification
 The hard part is now done.  All that remains is to package the EEG classifier in a program that will read a stream of real-time EEG signals and merrily produce a string of classifications in real-time.
 
-The section [Implementing real-time classifier in Python][(https://github.com/TwinNeuro/OpenBCI_Motor_Imagery/wiki/Implementing-a-real-time-classifier) gives much more detail on how we used the classifier model developed above to let the user play a simple game of Tetris (sort of!)
+The section [Implementing real-time classifier in Python](https://github.com/TwinNeuro/OpenBCI_Motor_Imagery/wiki/Implementing-a-real-time-classifier) gives much more detail on how we used the classifier model developed above to let the user play a simple game of Tetris (sort of!)
 
 The best place to go from here is [Experimental EEG Data Collection](https://github.com/TwinNeuro/OpenBCI_Motor_Imagery/wiki/Experimental-EEG-data-collection).
