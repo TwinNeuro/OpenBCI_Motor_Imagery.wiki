@@ -17,7 +17,7 @@ Our suggestion is to download the Python 3.X version of Anaconda as your base Py
 Follow the instructions on the [Martinos site](https://www.martinos.org/mne/stable/install_mne_python.html) to install the MNE library.  If you follow the process on this site, you will create a custom Python environment called "mne" with all the correct dependencies installed.
 
 ### PyRiemann
-PyRiemann is an amazing algorithm developed by Alex Barachant. It uses Riemannian geometry applied to the covariance matrix of the EEG signals to classify thoughts - with remarkable results! (Spoiler alert: this algorithm is like a new superpower - it was far superior to the Common Spatial Patterns classifier used in most imagery studies.  More about this later in the Analysis section)
+PyRiemann is an amazing algorithm developed by Alex Barachant. It uses Riemannian geometry applied to the covariance matrix of the EEG signals to classify thoughts - with remarkable results! (Spoiler alert: this algorithm is like a new superpower - it was far superior to the Common Spatial Patterns classifier used in most imagery studies.  More about this later in the Analysis section).
 
 The PyRiemann library must be installed in the same environment as the MNE library. To do this activate the "nme" environment in a terminal window:
 
