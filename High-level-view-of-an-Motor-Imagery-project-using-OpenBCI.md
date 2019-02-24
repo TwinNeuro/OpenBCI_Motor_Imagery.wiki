@@ -16,7 +16,7 @@ To create this EEG classifier we need train it on data from the subject.  This i
 The section [Experimental EEG Data Collection](https://github.com/TwinNeuro/OpenBCI_Motor_Imagery/wiki/Experimental-EEG-data-collection) goes into some detail describing the setup and process we used.
 
 ## Analysis and developing the classifier
-Once we have enough data we can start the process of developing the EEG classifier.  For us this was an iterative process, as we struggled with the realities of real-world experimentation. We hope that this guide will help you avoid much of this frustration.  
+Once we have enough raw EEG data with class labels we can start the process of developing the EEG classifier.  For us this was an iterative process, as we struggled with the realities of real-world experimentation. We hope that this guide will help you avoid much of this frustration.  
 
 The process of developing the classifier is typically divided into three steps:
 1. Preprocessing - cleaning and preparing the data for analysis
