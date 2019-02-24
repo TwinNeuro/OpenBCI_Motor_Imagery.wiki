@@ -20,11 +20,20 @@ Follow the instructions on the [Martinos site](https://www.martinos.org/mne/stab
 A modified version of the SNAP Stimulus Presentation Software supporting markers can be downloaded from the [TwinNeuro]{**insert links to the modified version**}
 
 SNAP requires Python 2.7 to run.  Create a Python 2.7 environment by running the following in the command line of a terminal (Mac OSX):
+
 `conda create -name py27 python=2.7`
 
 This will create a Python 2.7 environment called "py27" that you can use by activating it through the command line command
 
 `conda activate py27`
+
+SNAP also requires the Panda3D graphics library.  Once you have activate py27 download and install Panda3D with:
+
+`pip install Panda3D`
+
+SNAP will now be ready to run. You can test SNAP by running the following command from the SNAP home folder   
+`python launcher.py`
+
 
 # Download this repository
 
