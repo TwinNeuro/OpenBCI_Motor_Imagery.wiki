@@ -19,5 +19,8 @@ See the Juptyter notebook [Preprocessing-filtering.ipynb](https://github.com/Twi
 
 The process developed in this notebook was implemented in the Jupyter notebook [1-LoadandPreprocess-Final.ipynb](https://github.com/TwinNeuro/OpenBCI_Motor_Imagery/blob/master/docs/1-LoadandPreprocess-Final.md) (see the /src/ folder in repository for the source code)
 
+The last step of this processes opens up a MNE interactive chart to view the data 
+![](https://github.com/TwinNeuro/OpenBCI_Motor_Imagery/blob/master/docs/images/MNE_InteractiveGraph.png)
+
 ## 2. Preprocessing in MNE
 
