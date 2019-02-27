@@ -1,1 +1,23 @@
-more to come
+Now that you have one or more OpenBCI HEX data files on a Micro SD Card the data analysis can begin!
+
+We organized our data analysis into four steps:
+1. Data loading and filtering
+1. Preprocessing (in MNE)
+1. Feature extraction (in MNE)
+1. Training and validating the classifier (in MNE)
+
+## 1. Data loading and filtering
+It is always a good idea to have a good look at your data before starting the analysis.  This step comprised of six tasks:
+1. loading the data in HEX format from the SD Card and converting it Volts
+1. removing the DC bias (high-pass filtering)
+1. Low-pass filtering to remove all the high frequency components
+1. Applying a notch filter to fully remove the 60Hz mains noise
+1. Create a mne.raw object from the data by adding metadata and applying a montage
+1. Save the mne.raw object in .fif format for analysis in MNE
+
+See the Juptyter notebook [Preprocessing-filtering.ipynb](https://github.com/TwinNeuro/OpenBCI_Motor_Imagery/blob/master/docs/Preprocessing-Filtering/Preprocessing-Filtering.md) for an overview of the experimentation and development of the above process. 
+
+The process developed in this notebook was implemented in the Jupyter notebook [1-LoadandPreprocess-Final.ipynb](https://github.com/TwinNeuro/OpenBCI_Motor_Imagery/blob/master/docs/1-LoadandPreprocess-Final.md) (see the /src/ folder in repository for the source code)
+
+## 2. Preprocessing in MNE
+
