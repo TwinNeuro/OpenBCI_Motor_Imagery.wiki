@@ -13,7 +13,7 @@ It is always a good idea to have a good look at your data before starting the an
 1. Low-pass filtering to remove all the high frequency components
 1. Applying a notch filter to fully remove the 60Hz mains noise
 1. Create a mne.raw object from the data by adding metadata and applying a montage
-1. Save the mne.raw object in .fif format for analysis in MNE
+1. Save the mne.raw object in raw.fif format for analysis in MNE
 
 See the Juptyter notebook [Preprocessing-filtering.ipynb](https://github.com/TwinNeuro/OpenBCI_Motor_Imagery/blob/master/docs/Preprocessing-Filtering/Preprocessing-Filtering.md) for an overview of the experimentation and development of the above process. 
 
@@ -23,4 +23,15 @@ The last step of this processes opens up a MNE interactive chart to view the dat
 ![](https://github.com/TwinNeuro/OpenBCI_Motor_Imagery/blob/master/docs/images/MNE_InteractiveGraph.png)
 
 ## 2. Preprocessing in MNE
+Now that the filtered data is in MNE format it can be preprocessed in MNE.
+
+The steps are:
+1. For each individual trial:
+  1. Load the file into `raw` structure
+  1. Checking and cleaning
+    1. Statistical inspection of the data
+    1. Visual inspection of the data (histogram plots)
+    1. Annotating all bad data (out of limits)
+
+See the example Jupyter notebook is [2-Data analysis process-Jacqui-Proto3-Final](https://github.com/TwinNeuro/OpenBCI_Motor_Imagery/blob/master/docs/2-Data%20analysis%20process-Jacqui-Proto3-Final.md).  The source code is in the `/src/` folder [here ### insert link]()
 
