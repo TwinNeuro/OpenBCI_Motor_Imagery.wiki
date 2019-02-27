@@ -58,7 +58,7 @@ Points to include:
 ## Using the SNAP stimulus presentation software
 Download SNAP from the [TwinNeuro Github](https://github.com/TwinNeuro) repository.  This version of SNAP has some modifications that enable markers to be inserted into the OpenBCI data.  
 
-SNAP must be run in a Python 2.7 environment.  If you followed the instructions under the [Software Setup]() section you can activate this environment by typing the following in a terminal:  
+SNAP must be run in a Python 2.7 environment.  If you followed the instructions under the [Software Setup](https://github.com/TwinNeuro/OpenBCI_Motor_Imagery/wiki/Software-Setup) section you can activate this environment by typing the following in a terminal:  
 `conda activate py27`
 
 To see how SNAP works start up OpenBCI_GUI enter the following at the command line:  
