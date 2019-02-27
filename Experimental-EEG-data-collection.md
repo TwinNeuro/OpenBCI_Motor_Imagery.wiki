@@ -36,8 +36,7 @@ The figure below shows how the marker system works.
 ![](https://github.com/TwinNeuro/OpenBCI_Motor_Imagery/blob/master/docs/images/HowMarkersWork.png)  
 
 1. The SNAP software sends a UDP packet with the marker number to the IP address of the computer running OpenBCI_GUI.  If this is the same computer use the localhost ip of 127.0.0.1.  
-2. The OpenBCI_GUI receives the marker and immediately
-3. sends it to the OpenBCI Cyton board over the Wifi link
+2. The OpenBCI_GUI receives the marker and immediately sends it to the OpenBCI Cyton board over the Wifi link
 4. the OpenBCI firmware inserts the marker into the data stream
 5. The EEG data streamed back to the OpenBCI_GUI will have the marker in Channel 17
 
