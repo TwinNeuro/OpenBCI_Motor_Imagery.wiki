@@ -33,5 +33,4 @@ The steps are:
      1. Visual inspection of the data (histogram plots)
      1. Annotating all bad data (out of limits)
 
-See the example Jupyter notebook is [2-Data analysis process-Jacqui-Proto3-Final](https://github.com/TwinNeuro/OpenBCI_Motor_Imagery/blob/master/docs/2-Data%20analysis%20process-Jacqui-Proto3-Final.md).  The source code is in the `/src/` folder [here ### insert link]()
-
+See the example Jupyter notebook is [2-Data analysis process-Jacqui-Proto3-Final-Example.md](https://github.com/TwinNeuro/OpenBCI_Motor_Imagery/blob/master/docs/2-Data%20analysis%20process-Jacqui-Proto3-Final-Example/2-Data%20analysis%20process-Jacqui-Proto3-Final-Example.md).  The source code is in the `/src/` folder [here ### insert link]()
