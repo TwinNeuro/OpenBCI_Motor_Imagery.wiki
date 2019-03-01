@@ -29,9 +29,9 @@ The steps are:
 1. For each individual trial:
   1. Load the file into `raw` structure
   1. Checking and cleaning
-    1. Statistical inspection of the data
-    1. Visual inspection of the data (histogram plots)
-    1. Annotating all bad data (out of limits)
+     1. Statistical inspection of the data
+     1. Visual inspection of the data (histogram plots)
+     1. Annotating all bad data (out of limits)
 
 See the example Jupyter notebook is [2-Data analysis process-Jacqui-Proto3-Final](https://github.com/TwinNeuro/OpenBCI_Motor_Imagery/blob/master/docs/2-Data%20analysis%20process-Jacqui-Proto3-Final.md).  The source code is in the `/src/` folder [here ### insert link]()
 
